@@ -33,7 +33,7 @@ public class Receita {
         this.id = id;
     }
 
-    // ToString
+
     @Override
     public String toString() {
         return "Salario: " + salario + "\n" +
