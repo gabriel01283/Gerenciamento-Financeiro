@@ -3,7 +3,6 @@ package model;
 import java.math.BigDecimal;
 
 public class MetaFinanceira {
-
     private BigDecimal meta;
     private BigDecimal valorGuardado = BigDecimal.ZERO;
 
